@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ExemploEmAula/TriangleExemple.csproj" Id="5251508f-b4f5-4b5d-b9dd-da6b5b762ce8" />
+  <Project Path="PrimeirosExercicios/FirstExercises.csproj" Id="38501af3-e90b-4028-91ee-2f270830255b" />
+  <Project Path="ProductExemple/ProductExemple.csproj" Id="8423277b-f486-476c-aaeb-e18b752055b5" />
+  <Project Path="ReinforcementExercises/ReinforcementExercises.csproj" Id="a7118160-38a8-41a3-810f-dd197f980b45" />
+  <Project Path="SphereExemple/SphereExemple.csproj" Id="cc80fc2c-34a9-4302-935b-c3748417a893" />
+</Solution>
