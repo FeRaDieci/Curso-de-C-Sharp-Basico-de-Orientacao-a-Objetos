@@ -31,7 +31,7 @@
 Para encontrar o caminho do projeto sem o próprio arquivo (o exemplo usa especificamente o caminho dos exercícios de fixação, repita o mesmo para os outros projetos):
 <img width="1794" height="992" alt="image" src="https://github.com/user-attachments/assets/d7ce1802-a37d-478c-9630-2fc38649c19b" />
 
-
+Altere "Caminho da pasta do projeto\PastaProjeto" pelo caminho copiado no Explorador de Arquivos
 Para executar os exercícios de fixação (Reinforcement Exercises):
 ```cmd
 cd /d "Caminho da pasta do projeto\ReinforcementExercises"
