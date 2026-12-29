@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-    <b>Esse repositório se trada do capítulo de básico de orientação a objetos com C# do curso que estou fazendo, com diferentes projetos pequenos executáveis. Os projetos e classes estão em inglês para eu treinar meu inglês</b>
+    <b>Esse repositório se trata do capítulo de básico de orientação a objetos com C# do curso que estou fazendo, com diferentes projetos pequenos executáveis. Os projetos e classes estão em inglês para eu treinar meu inglês</b>
 </p>
 
 <h2 id="technologies">💻 Tecnologias</h2>
