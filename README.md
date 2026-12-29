@@ -4,8 +4,6 @@
  <a href="#technologies">Tecnologias</a> • 
  <a href="#started">Como utilizar</a> • 
   <a href="#routes">Entradas e saídas</a> •
- <a href="#colab">Collaborators</a> •
- <a href="#contribute">Contribute</a>
 </p>
 
 <p align="center">
